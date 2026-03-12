@@ -16,6 +16,7 @@ makedepends=(
     bc
     dtc
     cpio
+    python
 )
 options=(!strip)
 _commit=770e10fa15a00051eaef862e4cb2724f2f8fa568
